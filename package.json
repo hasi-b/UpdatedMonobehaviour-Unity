@@ -1,0 +1,10 @@
+{
+  "name": "com.gr13f.updatedmanager",
+  "version": "1.0.0",
+  "displayName": "Gr13f Updated Manager",
+  "description": "Managed update loop and MonoBehaviour base with auto registration.",
+  "unity": "2020.3",
+  "author": {
+    "name": "Gr13f"
+  }
+}
